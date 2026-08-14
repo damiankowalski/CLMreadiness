@@ -1,0 +1,12 @@
+# Scanner output
+CLM-Readiness-Report.csv
+*.csv
+
+# Logs / scratch
+*.log
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
